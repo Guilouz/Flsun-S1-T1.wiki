@@ -11,7 +11,7 @@
 
 ## Preparation
 > **• [Flash Motherboard Firmware](https://github.com/Guilouz/FLSUN-Open-Source-Edition/wiki/Flash-Motherboard-Firmware)** <br />
-> **• [Insert microSD Card in Screen Board](https://github.com/Guilouz/FLSUN-Open-Source-Edition/wiki/Insert-microSd-Card-in-Screen-Board)** <br />
+> **• [Insert microSD Card in Core Board](https://github.com/Guilouz/FLSUN-Open-Source-Edition/wiki/Insert-microSd-Card-in-Core-Board)** <br />
 > **• [First Boot](https://github.com/Guilouz/FLSUN-Open-Source-Edition/wiki/First-Boot)** <br />
 > **• [Slicer Settings](https://github.com/Guilouz/FLSUN-Open-Source-Edition/wiki/Slicer-Settings)** <br />
 > **• [SSH Connection](https://github.com/Guilouz/FLSUN-Open-Source-Edition/wiki/SSH-Connection)** <br />
