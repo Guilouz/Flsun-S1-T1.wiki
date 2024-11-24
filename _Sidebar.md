@@ -11,7 +11,7 @@
 
 ## Preparation
 > **• [Flash Motherboard Firmware](https://github.com/Guilouz/Flsun-S1-T1/wiki/Flash-Motherboard-Firmware)** <br />
-> **• [Insert microSD Card in Core Board](https://github.com/Guilouz/Flsun-S1-T1/wiki/Insert-microSd-Card-in-Core-Board)** <br />
+> **• [Insert microSD Card in Core Board](https://github.com/Guilouz/Flsun-S1-T1/wiki/Insert-microSD-Card-in-Core-Board)** <br />
 > **• [First Boot](https://github.com/Guilouz/Flsun-S1-T1/wiki/First-Boot)** <br />
 > **• [Slicer Settings](https://github.com/Guilouz/Flsun-S1-T1/wiki/Slicer-Settings)** <br />
 > **• [SSH Connection](https://github.com/Guilouz/Flsun-S1-T1/wiki/SSH-Connection)** <br />
