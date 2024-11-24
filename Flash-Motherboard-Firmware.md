@@ -12,4 +12,4 @@
 
 - Turn off the printer, you can remove the microSD card and screw the printer top cover back on.
 
-**Note:** If you want to go back to stock OS you need to reflash motherboad with this firmware: [Robin_nano35.bin for Stock OS](https://github.com/Guilouz/FLSUN-OS1-T1/raw/main/Firmwares/Motherboard/Stock/Robin_nano35.bin)
+**Note:** If you want to go back to stock OS you need to reflash motherboad with this firmware: [Robin_nano35.bin for Stock OS](https://github.com/Guilouz/FLSUN-S1-T1/raw/main/Firmwares/Motherboard/Stock/Robin_nano35.bin)
