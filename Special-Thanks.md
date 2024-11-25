@@ -1,5 +1,3 @@
-- [Guilouz](https://github.com/Guilouz)
-
 - [Taiwan22](https://github.com/Taiwan22)
 
 - [Arksine](https://github.com/Arksine/moonraker/commits?author=Arksine) for [Moonraker](https://github.com/Arksine/moonraker)
