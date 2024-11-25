@@ -3,7 +3,7 @@
 ## Informations
 > **• [About](https://github.com/Guilouz/Flsun-S1-T1/wiki)** <br />
 > **• [Screenshots](https://github.com/Guilouz/Flsun-S1-T1/wiki/Screenshots)** <br />
-> **• [Wiki Changelog](https://github.com/Guilouz/Flsun-S1-T1/wiki/Wiki-Changelog)** <br />
+> **• [Changelog](https://github.com/Guilouz/Flsun-S1-T1/wiki/Changelog)** <br />
 
 ## Prerequisites
 > **• [Prepare microSD Card for OS](https://github.com/Guilouz/Flsun-S1-T1/wiki/Prepare-microSD-Card-for-OS)** <br />
